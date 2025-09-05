@@ -1,0 +1,25 @@
+අද මට තියෙන්නේ, Project එකට වඩාත්ම ගැලපෙන්නේ, SQL ද? NOSQL ද කියලා තීරණය කරන්න. මට කිව්වා, AI Use කරන්න එපා. තනියම Research එකක් කරන්න කියලා.
+
+මේ Project එකට, SQL Database සුදුසු වෙන්නේ:
+
+
+#NOSQL වල, Relation වල, Forgign Key Consept එක Manuel Handle කරන්න 	   ඕනේ.
+
+#Forign key support නැති නිසා, SQL වල, එක Query එකකින් කරන දේට, MongoDB වල, Query 3ක්  Use කරන්න වෙනවා. ලොකු Project එකකට මේක කරදරයි.
+
+#Transaction Speed එක අඩු වෙනවා.
+
+#NoSQL වල, එකම වගුවේ, එකම Data එක, Dublicate වෙන එක සාමාන්‍ය දෙයක් නිසා, අපි Confuse වෙන්න තියෙන ඉඩකඩ වැඩියි.
+
+#Tables වල,  Schema එක (Columns) වෙනස් වෙන්නේ නෑ ගොඩක් වෙලාවට. මේ නිසා, NoSQL සුදුසු නෑ.
+
+
+
+
+
+
+පස්සේ මට කිව්වා, SQL වලින් හොඳම මොකද්ද කියලා තෝරන්න කියලා. SQL Server, MySQL, PostgreSQL, SQLite, වගේ ගොඩක් තියෙන නිසා. මේකෙන් මම PostgreSQL තෝරාගත්තා මොකද,
+
+#Microsoft SQL කියනෙන් Paid සහ Windows, Linux වල Run වෙන DBMS එකක්
+#SQLite lightweight වැඩ වලට හොඳයි
+#MySQL පරණයි වගේම Vulnerabilities තියෙනවා.
